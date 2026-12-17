@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Complementary Feeding, 6–24 Months · Vikkypaedia</title>
+<meta name="description" content="A self-directed learning module on complementary feeding for babies 6–24 months: pretest, five chapters with video clips, screenshots and transcripts, and a post-test.">
+<meta property="og:title" content="Complementary Feeding, 6–24 Months · Vikkypaedia">
+<meta property="og:description" content="Pretest → 5 short chapters → post-test. Built on the Spoken Tutorial (IIT Bombay) videos.">
+<style>
+:root{--bg:#f4f7f8;--surface:#fff;--surface-2:#eef3f4;--ink:#13232b;--ink-2:#3d5059;--ink-3:#5a6b73;--line:#d6e0e3;--brand:#0b6e69;--brand-ink:#fff;--brand-soft:#dff1ef;--ok:#1b7a3d;--ok-soft:#e3f4e8;--bad:#b3261e;--bad-soft:#fbe6e4;--warn:#8a5a00;--warn-soft:#fff3d6;
+--c1:#0b6e69;--c2:#2f5fb3;--c3:#7a4bb0;--c4:#b0521e;--c5:#a3264a;--r:14px;--shadow:0 1px 2px rgba(0,0,0,.06),0 4px 14px rgba(0,0,0,.06)}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0f14;--surface:#141b22;--surface-2:#1b242d;--ink:#e8eef1;--ink-2:#c2ced4;--ink-3:#9fb0b8;--line:#2a3640;--brand:#4cc3b9;--brand-ink:#06231f;--brand-soft:#123430;--ok:#6fd49a;--ok-soft:#12301f;--bad:#ff9a92;--bad-soft:#3a1714;--warn:#f3c467;--warn-soft:#33270b;
+--c1:#4cc3b9;--c2:#7fa8f0;--c3:#bb94ea;--c4:#f0a06e;--c5:#f08aa8;--shadow:none}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+a{color:var(--brand)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px 80px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--surface);padding:8px;z-index:9}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .in{max-width:860px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+.mark{font-weight:800;letter-spacing:.2px;color:var(--brand)}
+.top .t{font-size:.9rem;color:var(--ink-2);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pct{font-weight:700;font-size:.9rem}
+.bar{height:4px;background:var(--surface-2)}.bar i{display:block;height:100%;background:var(--brand);width:0;transition:width .4s}
+.hero{padding:28px 0 8px}
+.hero .brand{font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;color:var(--ink-3);font-weight:700}
+h1{font-size:1.85rem;line-height:1.2;margin:.3em 0}
+h2{font-size:1.35rem;line-height:1.3;margin:0 0 .4em}
+h3{font-size:1.08rem;margin:1.2em 0 .4em}
+.lede{color:var(--ink-2);font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:.85rem;color:var(--ink-2)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:18px;margin:16px 0}
+.path{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:16px 0}
+.step{text-align:center;font-size:.72rem;color:var(--ink-3)}
+.step b{display:block;height:8px;border-radius:99px;background:var(--surface-2);margin-bottom:4px;border:1px solid var(--line)}
+.step.done b{background:var(--brand);border-color:var(--brand)}
+.step.now{color:var(--ink);font-weight:700}
+.step.now b{background:var(--brand-soft);border-color:var(--brand)}
+label.f{display:block;font-weight:600;margin:10px 0 4px}
+input[type=text],select{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);min-height:44px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:10px 18px;border-radius:10px;border:1px solid var(--brand);background-color:var(--brand);color:var(--brand-ink);font:inherit;font-weight:700;cursor:pointer}
+.btn.ghost{background-color:transparent;color:var(--brand)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.note{background:var(--surface-2);border-radius:10px;padding:12px 14px;font-size:.95rem;color:var(--ink-2)}
+.warn{background:var(--warn-soft);color:var(--ink);border-left:4px solid var(--warn)}
+.q{border-top:1px solid var(--line);padding:16px 0}
+.q:first-of-type{border-top:0}
+.qn{font-size:.8rem;color:var(--ink-3);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.qs{font-weight:600;margin:4px 0 10px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:12px 14px;margin:8px 0;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit;cursor:pointer;min-height:48px}
+.opt .k{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--ink-3);display:grid;place-items:center;font-size:.85rem;font-weight:700;color:var(--ink-2)}
+.opt[aria-pressed=true]{border-color:var(--brand);background:var(--brand-soft)}
+.opt[aria-pressed=true] .k{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.right .k{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.wrong .k{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt:disabled{cursor:default}
+.fb{margin-top:8px;padding:10px 12px;border-radius:10px;font-size:.95rem}
+.fb.ok{background:var(--ok-soft)}.fb.no{background:var(--bad-soft)}
+.fb b{display:block}
+.chapter{border-left:5px solid var(--cc,var(--brand));padding:0}
+.chapter>summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;gap:12px;align-items:center;min-height:56px}
+.chapter>summary::-webkit-details-marker{display:none}
+.chapter .num{flex:0 0 36px;height:36px;border-radius:10px;background:var(--cc);color:#fff;display:grid;place-items:center;font-weight:800}
+@media (prefers-color-scheme:dark){.chapter .num{color:#0b0f14}}
+.chapter .ttl{flex:1}
+.chapter .ttl small{display:block;color:var(--ink-3);font-size:.85rem}
+.chapter .st{font-size:.8rem;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--surface-2);color:var(--ink-2);white-space:nowrap}
+.chapter .st.done{background:var(--ok-soft);color:var(--ok)}
+.chapter[data-locked] summary{opacity:.6;cursor:not-allowed}
+.chapter .body{padding:0 18px 18px}
+.obj{border:1.5px dashed var(--line);border-radius:12px;padding:10px 14px 10px 32px;margin:6px 0 14px}
+.obj li{margin:2px 0}
+.kp li{margin:6px 0}
+.clip{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:10px 0;background:var(--surface-2)}
+.clip .meta{padding:10px 14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between}
+.clip .meta div{font-size:.95rem}
+.clip .meta small{display:block;color:var(--ink-3)}
+.clip .frame{position:relative;padding-top:56.25%}
+.clip iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.figs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:10px 0}
+figure{margin:0;background:var(--surface-2);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--surface-2);cursor:zoom-in}
+figure .ph{aspect-ratio:16/9;display:grid;place-items:center;text-align:center;padding:10px;color:var(--ink-3);font-size:.85rem;border-bottom:1px dashed var(--line)}
+figcaption{padding:8px 10px;font-size:.85rem;color:var(--ink-2)}
+figcaption a{font-weight:600}
+details.tr{border:1px solid var(--line);border-radius:12px;margin:12px 0;background:var(--surface)}
+details.tr>summary{cursor:pointer;padding:12px 14px;font-weight:700;min-height:48px}
+.lines{padding:0 14px 12px;max-height:420px;overflow:auto}
+.ln{display:flex;gap:10px;padding:4px 0;border-bottom:1px dotted var(--line);font-size:.95rem}
+.ln a{flex:0 0 46px;font-variant-numeric:tabular-nums;font-size:.85rem;text-decoration:none;padding-top:2px}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--surface-2);color:var(--ink-2);margin-right:6px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.tile{background:var(--surface-2);border-radius:12px;padding:12px}
+.tile .v{font-size:1.6rem;font-weight:800}
+.tile .l{font-size:.85rem;color:var(--ink-3)}
+.cmp{margin:10px 0}
+.cmp div{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:.9rem}
+.cmp span{flex:0 0 70px}
+.cmp i{display:block;height:18px;border-radius:6px;background:var(--ink-3)}
+.cmp .post i{background:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.y{color:var(--ok);font-weight:800}.n{color:var(--bad);font-weight:800}
+.lock{font-size:.95rem;color:var(--ink-3)}
+canvas{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;margin-top:10px}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;place-items:center;z-index:20;padding:12px}
+.lb.on{display:grid}.lb img{max-width:100%;max-height:85dvh}
+.lb button{position:absolute;top:12px;right:12px}
+footer{font-size:.85rem;color:var(--ink-3);border-top:1px solid var(--line);margin-top:30px;padding-top:16px}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{header.top,.row,.chapter,#pre,#post,#welcome,footer,.path,.hero .chips{display:none!important}body{background:#fff}#certCard{box-shadow:none;border:0}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in"><span class="mark">Vikkypaedia</span><span class="t">Complementary Feeding · 6–24 months</span><span class="pct" id="pct">0%</span></div><div class="bar"><i id="barFill"></i></div></header>
+
+<main class="wrap" id="main">
+<section class="hero">
+  <div class="brand">Vikkypaedia · Paediatric Medical Education</div>
+  <h1>Complementary Feeding for Babies 6–24 Months</h1>
+  <p class="lede">When to start, what to give first, how much and how often at each age, and what to avoid. Two short videos, merged into one guided module.</p>
+  <div class="chips"><span class="chip">≈ 60 minutes</span><span class="chip">MBBS · PG · Nurses / ANMs / ASHAs · Parents</span><span class="chip">Pretest → 5 chapters → Post-test</span></div>
+  <div class="path" id="path" aria-label="Your learning path"></div>
+</section>
+
+<!-- WELCOME -->
+<section class="card" id="welcome">
+  <h2>Before you start</h2>
+  <p>This module follows a simple loop:</p>
+  <ol>
+    <li><b>Pretest (15 questions).</b> Answer from what you know now. You get your score, but the answers stay hidden until the end, so the post-test is a fair comparison.</li>
+    <li><b>Five chapters.</b> In each one, read the key points, watch the short clip, look at the screenshots and transcript, then answer two quick checks. A chapter is complete when both checks are correct.</li>
+    <li><b>Post-test (15 new questions).</b> These test the same points as the pretest, using different questions. You'll see both scores side by side, with every answer explained.</li>
+  </ol>
+  <label class="f" for="nm">Your name (prints on the certificate)</label>
+  <input type="text" id="nm" autocomplete="name" placeholder="e.g. Dr Asha Rao">
+  <label class="f" for="role">I am a…</label>
+  <select id="role"><option value="">Choose one</option><option>MBBS student</option><option>Postgraduate resident</option><option>Nurse / ANM / ASHA</option><option>Parent / caregiver</option><option>Other health professional</option></select>
+  <p class="note" style="margin-top:14px">Your progress is saved only in this browser on this device. Nothing is sent anywhere.</p>
+  <div class="row"><button class="btn" id="startBtn">Start the pretest</button></div>
+</section>
+
+<!-- PRETEST -->
+<section class="card" id="pre" hidden>
+  <h2>Pretest</h2>
+  <p class="note">15 questions. Choose one answer for each. Answers are revealed after the post-test.</p>
+  <div id="preQs"></div>
+  <div class="row"><button class="btn" id="preSubmit" disabled>Submit pretest</button></div>
+  <div id="preResult"></div>
+</section>
+
+<!-- CHAPTERS -->
+<section id="chapters" aria-label="Self-directed learning"></section>
+
+<!-- POST-TEST -->
+<section class="card" id="post">
+  <h2>Post-test</h2>
+  <p class="lock" id="postLock">This unlocks when all five chapters are complete.</p>
+  <div id="postBody" hidden>
+    <p class="note">15 new questions on the same learning points. A score of 12/15 (80%) or more earns the certificate.</p>
+    <div id="postQs"></div>
+    <div class="row"><button class="btn" id="postSubmit" disabled>Submit post-test</button></div>
+  </div>
+  <div id="results"></div>
+</section>
+
+<!-- CERTIFICATE -->
+<section class="card" id="certCard" hidden>
+  <h2>Certificate of completion</h2>
+  <canvas id="cert" width="1600" height="1131" aria-label="Certificate"></canvas>
+  <div class="row"><button class="btn" id="dlCert">Download certificate (PNG)</button><button class="btn ghost" onclick="window.print()">Print / save as PDF</button></div>
+</section>
+
+<!-- FULL TRANSCRIPTS -->
+<section class="card" id="full">
+  <h2>Full transcripts</h2>
+  <p class="note">Both videos in full, for reading or revision. Tap a time to open the video at that moment.</p>
+  <div id="fullTr"></div>
+</section>
+
+<section class="card">
+  <h2>About this module</h2>
+  <p><b>Source.</b> The teaching content, transcripts and screenshots come from two videos by <b>Spoken Tutorial, IIT Bombay</b> (Health and Nutrition series): <a href="https://www.youtube.com/watch?v=n3VhshNHo98" target="_blank" rel="noopener">General Guidelines for Complementary Feeding</a> and <a href="https://www.youtube.com/watch?v=sLhLpsORufw" target="_blank" rel="noopener">Complementary Food for 6 to 24 Month Old Babies</a>. Spoken Tutorial content is licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. The transcripts are reproduced verbatim from the official Spoken Tutorial timed scripts.</p>
+  <p><b>This module</b> (structure, questions, key-point summaries) is by Dr Vikram Sakaleshpur Kumar and is shared under the same licence, CC BY-SA 4.0. The Vikkypaedia name and the certificate signature block are excluded.</p>
+  <p><b>Limits.</b> The certificate records completion of a self-assessed online module. It is not a clinical credential. Feeding advice for an individual baby, especially a sick or premature one, or one with an allergy, should come from their doctor.</p>
+  <p class="note">Video timestamps come from the official scripts and may differ by a few seconds on YouTube.</p>
+  <div class="row"><button class="btn ghost" id="resetBtn">Erase my progress</button></div>
+</section>
+
+<footer>Vikkypaedia · Paediatric Medical Education · Dr Vikram Sakaleshpur Kumar, Medical Educator · Module v1.0 (December 2026)</footer>
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Screenshot"><button class="btn" id="lbClose">Close</button><img id="lbImg" alt=""></div>
+
+<script>
+"use strict";
+const VID={A:{id:"n3VhshNHo98",name:"General Guidelines for Complementary Feeding"},B:{id:"sLhLpsORufw",name:"Complementary Food for 6 to 24 Month Old Babies"}};
+
+/* ---------- Verbatim transcripts: Spoken Tutorial, IIT Bombay, CC BY-SA 4.0 ---------- */
+const TR={A:`00:00|Welcome to the spoken tutorial on general guidelines for complementary feeding.
+00:06|In this tutorial, we will learn about:
+00:09|The importance of starting complementary food for 6 month old babies.
+00:17|Complementary feeding guidelines for 6 to 24 month old babies.
+00:23|Let us begin.
+00:25|A baby must be breastfed exclusively from the time of birth to 6 months of age.
+00:33|6 months of age does not mean the start of the 6th month of a baby’s life.
+00:40|She has completed 6 months and started the 7th month of her life.
+00:47|At this age, exclusive breastfeeding is not enough for a baby.
+00:54|Along with breastmilk, nutritious home-cooked food must be given to the baby.
+01:00|This food is called complementary food.
+01:05|It must be given to a baby from 6 months to 24 months of age.
+01:13|It plays a crucial role in making the baby tall, healthy and intelligent.
+01:21|It is important to start complementary feeding at 6 months of age.
+01:27|Otherwise, the baby's growth and development will be hindered.
+01:33|There are also chances that the baby might reject solid food at a later age.
+01:41|Remember, complementary food supports breastfeeding.
+01:46|Therefore, breastfeeding must be continued till at least 2 years of age.
+01:54|The type, consistency and amount of complementary food varies with baby’s age.
+02:03|There are specific recommendations for each group.
+02:08|They are discussed in detail in another tutorial in the same series.
+02:14|Now, let’s discuss important guidelines for complementary feeding at all ages.
+02:23|Any new food must be first given separately to a baby.
+02:29|It should be combined with other foods later.
+02:33|This will help to assess if the baby is allergic to a particular food.
+02:40|Eating a variety of foods is essential for good nutrition.
+02:46|Every 4th day, add a new food to the baby’s diet.
+02:52|Start with 1 tablespoon of the new food along with the previously given food.
+02:59|Gradually increase its amount every day.
+03:03|Nutrient dense food from all 8 food groups must be added gradually.
+03:11|The first and most important food group is breastfeeding.
+03:17|It must be included every day along with other food groups.
+03:22|Grains, roots and tubers are the second food group.
+03:28|Legumes, seeds and nuts are the third group.
+03:33|Fourth group is milk products.
+03:37|Meat, fish and chicken are the fifth group.
+03:43|Egg is the sixth group.
+03:46|Vitamin A rich fruits and vegetables are the seventh group.
+03:52|Lastly, the eighth group is other fruits and vegetables.
+03:58|Ideally, a baby’s diet must include all 8 food groups.
+04:05|If a baby’s diet has less than 5 of these groups, it is a severe problem.
+04:13|It must be corrected immediately.
+04:16|Some babies do not have access to breastmilk at all.
+04:22|Include food from the remaining 7 groups every day in their diet.
+04:28|Also, give them 500 ml of animal milk and 2 extra servings of meals per day.
+04:39|Always boil the animal milk before feeding it to the baby.
+04:45|Now, let’s discuss the order of adding new food groups to a baby’s diet.
+04:52|Along with breastmilk, start giving complementary food from the first 6 groups.
+05:00|Baby needs a higher quantity of nutrients after 6 months of age.
+05:06|However, the quantity of food that can be given in the initial days is small.
+05:14|Therefore, nutrient dense food from the first 6 groups can be given.
+05:20|These foods are rich in nutrients such as protein and good fats.
+05:27|They are important for the development of the baby's height and muscle mass.
+05:34|Good fats are important for baby’s brain development.
+05:40|After these foods, start giving vegetables and fruits.
+05:45|Vegetables and fruits are high in vitamins and minerals.
+05:52|However, they are not as dense in protein and fat as the first 6 groups.
+06:00|Therefore, they are started later to avoid weight stagnation or loss.
+06:07|Also, fruits are sweet to taste.
+06:11|It is important that babies try a variety of tastes before the sweet taste.
+06:18|Trying different tastes helps babies to accept more foods.
+06:24|This reduces the chance of them becoming a picky eater later.
+06:31|Hence, fruits are added to a baby’s diet after adding all other types of food.
+06:39|Giving fresh, seasonal, local fruits once or twice a day is recommended.
+06:47|Fruit can be given as a dessert after a regular meal.
+06:52|Fruit puree should not be mixed with baby’s regular meals.
+06:58|Fruit juice is not recommended for this age group.
+07:03|It includes both homemade and readymade fruit juice.
+07:09|Remember, continue breastfeeding upto 2 years.
+07:15|Avoid giving hard foods that may cause a baby to choke.
+07:21|Whole nuts, grapes, chickpeas and raw carrot pieces are examples of such foods.
+07:30|Freshly cooked homemade food, prepared hygienically, is the best for the baby.
+07:37|If baby food is to be stored, please watch our tutorial on safe storage.
+07:44|Safe preparation and serving of baby food is also discussed in the same tutorial.
+07:52|Please visit our website for more details.
+07:56|Along with food, boiled and cooled water can be given to a 6-month-old baby.
+08:03|Start with 30 to 60 ml of water, twice a day.
+08:10|It should be increased in hot weather as per the baby’s demand.
+08:16|Breast milk and water are the best drinks for a baby.
+08:21|However, they must be timed correctly.
+08:25|Do not breastfeed or give water to a baby before a meal.
+08:31|A hungry baby is more likely to try new foods.
+08:37|Baby can be breastfed or given water 20 to 30 minutes before or after a meal.
+08:46|Adequate complementary feeding is necessary for a baby to grow well.
+08:52|This brings us to the end of this tutorial. Thank you for joining.`,
+B:`00:00|Welcome to the spoken tutorial on complementary food for 6 to 24 month old babies.
+00:09|In this tutorial, we will learn about homemade nutritious complementary food.
+00:16|We will discuss its amount,
+00:18|type
+00:20|and frequency.
+00:23|Let us begin with complementary food for a 6-month-old baby.
+00:29|Remember, complementary food should be started after a baby completes 6 months.
+00:38|Baby’s first meal should be a thick puree or paste made of only one food.
+00:46|Let’s see some examples of foods which can be used for this meal.
+00:52|Whole beans like sprouted, cooked and pureed chickpeas can be used.
+01:00|Grains such as sprouted, cooked and pureed finger millet can also be chosen.
+01:07|Split pulses like soaked, cooked and pureed split green gram beans can be used.
+01:16|Non-vegetarian foods like cooked and pureed egg, chicken, fish can also be used.
+01:25|Choose any one of them to make a thick paste.
+01:30|Here, sprouted, cooked and pureed red kidney beans is chosen as the 1st food.
+01:38|If required, add a little breast milk to the food to make a paste.
+01:45|Use boiled and cooled water only if breast milk is not available.
+01:53|The consistency of puree or paste is extremely important.
+01:59|It must be thick enough to easily stay on the spoon even when tilted.
+02:06|Feed 1 tablespoon of the 1st food for the baby’s 1st meal on the 1st day.
+02:14|Give another tablespoon of the 1st food for a 2nd meal on the same day.
+02:21|Along with these 2 meals on the 1st day, breastfeed the baby adequately.
+02:29|Please note, the tablespoon used in this tutorial holds about 15 grams of food.
+02:37|On the 2nd day, feed 2 tablespoons of the same food per meal.
+02:44|Give two such meals on that day along with breastfeeding.
+02:50|On the 3rd day, feed 3 tablespoons of the same food in each meal.
+02:57|Give 2 such meals on that day along with breastfeeding.
+03:03|4th day is the day to start giving a 2nd new food.
+03:09|Choose one new nutrient dense food from any food group.
+03:15|Food groups are explained in another tutorial of the same series.
+03:22|Here, sprouted, cooked and pureed finger millet is chosen as the 2nd food.
+03:30|Make a thick paste of this food with breastmilk or with boiled and cooled water.
+03:38|Start with 1 tablespoon of the 2nd food paste per meal.
+03:44|Give it along with 3 tablespoons of the 1st food paste.
+03:50|A total of 4 tablespoons of food paste must be given in each meal.
+03:57|Give 2 such meals on the 4th day along with breastfeeding.
+04:03|On the 5th day, increase the amount of the 2nd paste to 2 tablespoons per meal.
+04:11|Give it along with 2 tablespoons of the 1st food paste in each meal.
+04:18|Give 2 such meals on the 5th day along with breastfeeding.
+04:24|On the 6th day, increase the amount of the 2nd paste to 3 tablespoons per meal.
+04:32|Give it along with 1 tablespoon of the 1st food paste in each meal.
+04:39|Give 2 such meals on the 6th day along with breastfeeding.
+04:45|On the 7th day, start giving a 3rd new nutrient dense food paste.
+04:53|In this picture, egg is chosen to make the 3rd new food paste.
+04:59|Start with 1 tablespoon of the 3rd food paste per meal.
+05:05|Give it along with 3 tablespoons of the 1st and 2nd food pastes.
+05:12|A total of 4 tablespoons of food paste must be given in each meal.
+05:19|Give 2 such meals on the 7th day along with breastfeeding.
+05:25|Gradually increase the amount of the 3rd food paste to 3 tablespoons per meal.
+05:33|Always give it along with all the previously given paste.
+05:38|Feed a total of 4 tablespoons of food paste in each meal.
+05:45|Give 2 such meals a day to a 6-month-old baby along with breastfeeding.
+05:53|Similarly, give a 4th new nutrient dense food paste on the 10th day.
+06:00|In this picture, fish is used to make the 4th new food paste.
+06:07|Then, give a 5th new food on the 13th day and so on.
+06:14|Keep adding a new food every 4th day.
+06:19|Continue until the baby eats a wide variety of foods from all food groups.
+06:26|After starting new cereals and pulses, always combine them in a baby’s meals.
+06:34|Give such combinations as soon as possible after 6 months of age.
+06:41|They will provide complete protein to a baby.
+06:46|Use various techniques that increase the absorption of nutrients from food.
+06:53|Some examples are roasting, soaking, germinating, fermenting and cooking.
+07:02|These techniques are discussed in detail in other tutorials of the same series.
+07:10|Freshly cooked homemade food, prepared hygienically, is the best for the baby.
+07:17|If baby food is to be stored, please follow the recommended safety guidelines.
+07:25|Safe preparation and storage of baby food is explained in another tutorial.
+07:32|Safe serving of baby food is also discussed in the same tutorial.
+07:39|Please visit our website for more details.
+07:44|Now, let’s discuss complementary feeding for a 7-month-old baby.
+07:51|At this age, gradually increase the quantity of food to half cup per meal.
+07:58|Also increase the number of meals to 3 per day along with breastfeeding.
+08:06|Please note, the cup used in this tutorial has a capacity of 250 ml.
+08:14|At this age, the consistency of the food must be changed.
+08:21|The food given to a 7 month old baby should be mashed or lumpy.
+08:28|An example of such food is jackfruit seeds porridge.
+08:33|When the baby is 8 months old, increase the number of meals to 4 per day.
+08:41|Continue giving half cup of food per meal.
+08:46|Continue breastfeeding.
+08:49|At this age, stop giving food purees and pastes to the baby.
+08:56|Start giving soft chunky nutritious food.
+09:01|An example of such food is sprouted and cooked chickpeas.
+09:08|When the baby is 9 to 11 months old, start giving soft finger foods.
+09:15|Finger foods are foods meant to be eaten directly with hands.
+09:22|Boiled egg and cooked vegetable pieces are examples of such foods.
+09:29|At this age, increase the number of meals to 5 per day.
+09:35|Continue giving half cup of food in each meal.
+09:41|Continue breastfeeding.
+09:44|After completing 12 months, a baby can start eating a part of the family meals.
+09:52|At this age, increase the amount of food to 1 cup per meal.
+09:59|Continue giving 5 meals a day along with breastfeeding.
+10:05|5 meals a day can also be given as 3 main meals and 2 snacks.
+10:12|For a snack, 1 cup of nutritious food should be given.
+10:19|Fruit, curd, cooked cottage cheese and cooked vegetables are examples of snacks.
+10:28|Add nutritious nuts, seeds and leaf powders to these snacks while cooking.
+10:36|Nutritious powder recipes are discussed in another tutorial of the same series.
+10:44|Remember, continue breastfeeding at least till 2 years.
+10:51|Also, do not add salt to the food prepared for the baby.
+10:58|Before completing 2 years of age, do not give any type of sugar to the baby.
+11:05|It includes jaggery, honey and fruit juices.
+11:11|Also, do not give tea, coffee, packaged food or drinks
+11:17|and any outside food.
+11:21|These were specific complementary feeding guidelines as per baby’s age.
+11:28|There are many more important feeding guidelines for babies of all ages.
+11:35|They are discussed in detail in another tutorial in the same series.
+11:42|This brings us to the end of this tutorial. Thank you for joining.`};
+const sec=t=>{const[m,s]=t.split(":").map(Number);return m*60+s};
+const LINES={};for(const v in TR)LINES[v]=TR[v].split("\n").map(l=>{const i=l.indexOf("|");return{t:l.slice(0,i),s:sec(l.slice(0,i)),x:l.slice(i+1)}});
+const mmss=s=>String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
+const ytLink=(v,s)=>"https://www.youtube.com/watch?v="+VID[v].id+"&t="+s+"s";
+
+/* ---------- Learning objectives (one pre item + one post item each) ---------- */
+const OBJ=["Define “6 months of age” for starting complementary food",
+"Explain why complementary feeding must start on time",
+"State how long breastfeeding should continue",
+"Explain why each new food is first given on its own",
+"Apply the “new food every 4th day, start with 1 tablespoon” rule",
+"Prepare the first meal with the right consistency",
+"Plan the day-by-day schedule for a 6-month-old",
+"Name the 8 food groups and the minimum diversity",
+"Explain which food groups to start first, and why",
+"Give fruit the right way, and avoid fruit juice",
+"Feed a baby who has no access to breast milk",
+"Match quantity, meals per day and texture to age",
+"Combine cereals with pulses and improve nutrient absorption",
+"Prevent choking and time drinks around meals",
+"List what to avoid before 2 years"];
+
+/* ---------- Chapters ---------- */
+const CH=[
+{t:"Why and when to start",s:"Completed 6 months · why timing matters · breastfeeding continues",c:"--c1",
+ obj:[0,1,2],
+ kp:["“6 months of age” means the baby has <b>completed</b> 6 months and started the 7th month, not the start of the 6th month.","Breast milk alone is exclusive until then. After that it is no longer enough, so nutritious <b>home-cooked</b> food is added. This is complementary food, given from 6 to 24 months.","Starting on time supports height, health and intelligence. Starting late hinders growth and development, and the baby may later <b>reject solid food</b>.","Complementary food <b>supports</b> breastfeeding; it does not replace it. Continue breastfeeding till <b>at least 2 years</b>.","Type, consistency and amount change with age (Chapter 4)."],
+ clips:[["A",25,134,"Why exclusive breastfeeding stops being enough at 6 months, and what happens if food starts late."],["B",23,38,"The reminder: start only after the baby completes 6 months."]],
+ figs:[["a01","A",40,"Completed 6 months = start of the 7th month"],["a02","A",73,"Complementary food: tall, healthy, intelligent"]],
+ checks:[{q:"Between which ages is complementary food given, according to the videos?",o:["4 to 12 months","6 to 24 months","6 to 12 months","12 to 36 months"],a:1,r:"Complementary food is given from 6 months to 24 months, along with breast milk."},
+ {q:"Which statement matches the videos?",o:["Complementary food replaces breastfeeding at 1 year","Complementary food supports breastfeeding, which continues till at least 2 years","Breastfeeding should stop when the baby eats 3 meals a day","Breastfeeding and complementary food should not be given on the same day"],a:1,r:"The videos say complementary food <i>supports</i> breastfeeding, so breastfeeding continues till at least 2 years of age."}]},
+{t:"How to start: the first weeks",s:"First meal · consistency · one new food every 4th day",c:"--c2",
+ obj:[3,4,5,6],
+ kp:["The first meal is a <b>thick puree or paste of one food only</b>, e.g. sprouted, cooked, pureed chickpeas or red kidney beans; finger millet; soaked split green gram; or cooked, pureed egg, chicken or fish.","To make a paste, add a little <b>breast milk</b>. Use boiled and cooled water only if breast milk is not available.","Consistency test: thick enough to <b>stay on the spoon when it is tilted</b>.","Every new food is given <b>on its own first</b> and combined later, so an allergy can be spotted.","Add a new food <b>every 4th day</b>, starting with <b>1 tablespoon</b> (about 15 g) and increasing daily.","At 6 months: <b>2 meals a day</b> plus breastfeeding; from day 4, a total of <b>4 tablespoons per meal</b>."],
+ clips:[["A",143,183,"The new-food rules: alone first, every 4th day, start with 1 tablespoon."],["B",38,379,"The first meal, the spoon-tilt test, and the day-by-day schedule from day 1 to day 13."]],
+ table:true,
+ figs:[["b01","B",76,"First-food options: beans, millet, green gram, egg, chicken, fish"],["b02","B",119,"Consistency: stays on the spoon when tilted"],["b03","B",149,"The tablespoon used holds about 15 g"],["b04","B",224,"Day 4: 1 tbsp new food + 3 tbsp first food"],["a03","A",160,"A variety of foods, one new food every 4th day"],["b05","B",374,"Keep adding a new food every 4th day"]],
+ checks:[{q:"Day 2 of complementary feeding at 6 months. How much of the first food is given?",o:["1 tablespoon per meal, 2 meals","2 tablespoons per meal, 2 meals","3 tablespoons per meal, 3 meals","½ cup per meal, 2 meals"],a:1,r:"Day 1: 1 tbsp per meal; day 2: 2 tbsp per meal; day 3: 3 tbsp per meal, always 2 meals a day plus breastfeeding."},
+ {q:"Day 7: egg is the third new food. What goes into each meal?",o:["4 tablespoons of egg paste","1 tablespoon of egg paste + 3 tablespoons of the earlier pastes","2 tablespoons of egg paste + 2 tablespoons of the earlier pastes","1 tablespoon of egg paste only"],a:1,r:"Each new food starts at 1 tablespoon alongside the earlier foods, keeping the total at 4 tablespoons a meal, then rises gradually to 3 tablespoons."}]},
+{t:"What to give: the 8 food groups",s:"Food groups · which come first · fruit · complete protein",c:"--c3",
+ obj:[7,8,9,12],
+ kp:["The 8 groups: <b>1</b> breast milk (the first and most important, every day) · <b>2</b> grains, roots and tubers · <b>3</b> legumes, seeds and nuts · <b>4</b> milk products · <b>5</b> meat, fish and chicken · <b>6</b> egg · <b>7</b> vitamin A-rich fruits and vegetables · <b>8</b> other fruits and vegetables.","Ideally all 8 groups. <b>Fewer than 5 groups is a severe problem</b> to be corrected immediately.","Start with <b>groups 1–6</b>: the baby needs more nutrients but eats small amounts, and these foods are dense in protein (height, muscle) and good fats (brain).","Vegetables and fruits come <b>later</b>: rich in vitamins and minerals but less dense in protein and fat, so starting them early risks weight stagnation or loss.","Fruits come <b>last</b>: babies should try many tastes before sweet ones, to accept more foods and avoid picky eating.","Fruit: fresh, seasonal, local, once or twice a day, <b>as a dessert after a meal</b>, never mixed into meals. <b>No fruit juice</b>, homemade or readymade.","Once cereals and pulses are started, <b>combine them</b> for complete protein. Roasting, soaking, germinating, fermenting and cooking improve absorption."],
+ clips:[["A",183,253,"The 8 food groups, and the “fewer than 5” warning."],["A",285,423,"Why groups 1–6 come first, then vegetables, and fruits last; how to give fruit."],["B",386,430,"Cereal + pulse combinations and preparation techniques."]],
+ figs:[["a04","A",238,"Food groups: fruits and vegetables"],["a05","A",245,"Fewer than 5 groups is a severe problem"],["a07","A",320,"Groups 1–6: protein and good fats"],["a08","A",407,"Fruit as dessert; no fruit juice"]],
+ checks:[{q:"Which is the seventh food group in the videos?",o:["Legumes, seeds and nuts","Milk products","Vitamin A-rich fruits and vegetables","Other fruits and vegetables"],a:2,r:"Group 7 is vitamin A-rich fruits and vegetables; group 8 is other fruits and vegetables. Legumes are group 3, milk products group 4."},
+ {q:"How should fruit puree be given?",o:["Mixed into the baby’s regular meals","As a dessert after a regular meal","As juice between meals","Only at bedtime"],a:1,r:"Fruit is given as a dessert after a regular meal, and fruit puree should not be mixed into regular meals."}]},
+{t:"How much and how often, by age",s:"7 months · 8 months · 9–11 months · 12–24 months",c:"--c4",
+ obj:[11],
+ kp:["Measures used: <b>tablespoon ≈ 15 g</b>; <b>cup = 250 ml</b>."],
+ ages:true,
+ clips:[["B",464,644,"Quantity, meals per day and texture at each age, plus snack ideas."]],
+ figs:[["b06","B",471,"7 months: ½ cup, 3 meals"],["b07","B",501,"7 months: mashed or lumpy (jackfruit seed porridge)"],["b08","B",536,"8 months: soft, chunky food"],["b09","B",555,"9–11 months: soft finger foods"],["b10","B",605,"12–24 months: 3 main meals + 2 snacks"]],
+ checks:[{q:"A 7-month-old: what quantity, frequency and texture?",o:["4 tbsp, 2 meals, smooth paste","½ cup, 3 meals, mashed or lumpy","½ cup, 4 meals, soft chunky","1 cup, 5 meals, family food"],a:1,r:"At 7 months: ½ cup per meal, 3 meals a day, mashed or lumpy, plus breastfeeding."},
+ {q:"Which food fits a 10-month-old, according to the videos?",o:["Smooth paste only","Soft finger foods such as boiled egg or cooked vegetable pieces","Whole grapes","Packaged baby biscuits"],a:1,r:"From 9 to 11 months, soft finger foods are started (boiled egg, cooked vegetable pieces), 5 meals a day, ½ cup each."}]},
+{t:"Safety, drinks and what to avoid",s:"No breast milk · choking · hygiene · water · salt and sugar",c:"--c5",
+ obj:[10,13,14],
+ kp:["<b>No access to breast milk:</b> foods from the other 7 groups every day, plus <b>500 ml of animal milk</b> and <b>2 extra meals</b> a day. <b>Always boil</b> animal milk.","<b>Choking:</b> avoid hard foods such as whole nuts, grapes, chickpeas and raw carrot pieces.","Freshly cooked, homemade, <b>hygienically prepared</b> food is best (safe storage and serving are covered in another Spoken Tutorial).","<b>Water:</b> boiled and cooled, from 6 months; start with <b>30–60 ml twice a day</b>, more in hot weather as the baby demands.","Breast milk and water are the best drinks, but <b>not just before a meal</b>: a hungry baby tries new foods more readily. Give them <b>20–30 minutes before or after</b> a meal.","<b>Before 2 years:</b> no added salt; no sugar of any kind (jaggery, honey, fruit juice); no tea, coffee, packaged food or drinks, or outside food."],
+ clips:[["A",256,285,"Babies without breast milk."],["A",429,526,"Choking, hygiene, water, and timing drinks around meals."],["B",644,681,"Salt, sugar and other things to avoid before 2 years."]],
+ figs:[["a06","A",262,"No breast milk: foods from the other 7 groups, 500 ml boiled milk, 2 extra meals"],["a09","A",441,"Choking hazards"],["a10","A",483,"Water: 30–60 ml, twice a day"],["a11","A",517,"Breast milk or water 20–30 min before or after meals"],["b11","B",651,"No salt in the baby’s food"],["b12","B",658,"No sugar of any kind before 2 years: jaggery, honey, fruit juice"]],
+ checks:[{q:"How much water does a 6-month-old start with, per the videos?",o:["None until 1 year","30–60 ml of boiled, cooled water, twice a day","250 ml of water with every meal","As much tap water as the baby wants"],a:1,r:"Start with 30–60 ml of boiled, cooled water twice a day, and increase it in hot weather as the baby demands."},
+ {q:"Which are the best drinks for a baby, according to the videos?",o:["Breast milk and water","Fruit juice and milk","Tea with milk and water","Packaged health drinks"],a:0,r:"Breast milk and water are the best drinks, given 20–30 minutes before or after a meal rather than just before it."}]}
+];
+const AGES=[["7 months","½ cup","3 / day","Mashed or lumpy (e.g. jackfruit seed porridge)"],["8 months","½ cup","4 / day","Stop purees; soft chunky food (e.g. sprouted, cooked chickpeas)"],["9–11 months","½ cup","5 / day","Soft finger foods (e.g. boiled egg, cooked vegetable pieces)"],["12–24 months","1 cup","5 / day (3 meals + 2 snacks)","Part of family meals; snacks such as fruit, curd, cooked cottage cheese, cooked vegetables, with nut, seed and leaf powders added while cooking"]];
+const DAYS=[["1","1 tbsp food 1","—"],["2","2 tbsp food 1","—"],["3","3 tbsp food 1","—"],["4","1 tbsp food 2 + 3 tbsp food 1","4 tbsp"],["5","2 tbsp food 2 + 2 tbsp food 1","4 tbsp"],["6","3 tbsp food 2 + 1 tbsp food 1","4 tbsp"],["7","1 tbsp food 3 + 3 tbsp earlier foods","4 tbsp"],["8–9","food 3 rises to 3 tbsp, with earlier foods","4 tbsp"],["10, 13 …","a new food every 4th day","4 tbsp"]];
+
+/* ---------- Pretest (form A) and post-test (form B): item i tests objective i ---------- */
+const PRE=[
+{q:"A baby was born on 10 January. From which date should complementary food start?",o:["10 June","10 July","10 August","10 April"],a:1,r:"“6 months of age” means completed 6 months, i.e. the start of the 7th month. A baby born on 10 January completes 6 months on 10 July."},
+{q:"What does the video say can happen if complementary food is started late?",o:["The baby accepts more foods later","Growth and development are hindered, and the baby may reject solid food later","The baby gains weight faster","Nothing, if the baby is breastfed well"],a:1,r:"Starting late hinders growth and development, and the baby may reject solid food at a later age."},
+{q:"Until what age should breastfeeding continue, at least?",o:["1 year","18 months","2 years","6 months"],a:2,r:"Complementary food supports breastfeeding, which continues till at least 2 years of age."},
+{q:"Why is each new food first given on its own, before mixing it with other foods?",o:["It tastes better alone","To find out whether the baby is allergic to that food","It is quicker to cook","It is digested faster alone"],a:1,r:"Giving a new food separately first helps to assess whether the baby is allergic to that particular food."},
+{q:"How often should a new food be added to the baby’s diet?",o:["Every day","Every 2nd day","Every 4th day","Once a week"],a:2,r:"Every 4th day, add a new food, starting with 1 tablespoon along with the foods already given."},
+{q:"What should the first meal’s consistency be?",o:["Thin enough to drink from a cup","Thick enough to stay on the spoon even when the spoon is tilted","Like a watery soup","Dry, firm lumps"],a:1,r:"The puree or paste must be thick enough to stay on the spoon even when tilted."},
+{q:"Rajma was started on day 1 and finger millet on day 4. On day 5, what goes into each meal?",o:["1 tbsp millet + 3 tbsp rajma","2 tbsp millet + 2 tbsp rajma","3 tbsp millet + 1 tbsp rajma","4 tbsp millet only"],a:1,r:"Day 4: 1 + 3; day 5: 2 + 2; day 6: 3 + 1. The total stays at 4 tablespoons a meal, 2 meals a day."},
+{q:"In one day a 9-month-old gets breast milk, rice, dal and banana. What do the videos say about this diet?",o:["4 groups; adequate","4 groups; a severe problem to correct immediately","5 groups; adequate","3 groups, because breast milk does not count"],a:1,r:"Breast milk (1), grains (2), legumes (3) and other fruit (8) make 4 groups. Fewer than 5 groups is a severe problem that must be corrected immediately."},
+{q:"Which food groups should be started first, and why?",o:["Fruits, because they are easy to digest","Vegetables, because they are rich in vitamins","Groups 1–6, because they are dense in protein and good fats while the baby eats small amounts","All 8 groups together from day 1"],a:2,r:"The baby needs more nutrients but can eat only small amounts, so the nutrient-dense groups 1–6 come first."},
+{q:"What is the right way to give fruit to a 9-month-old?",o:["Fresh, seasonal, local fruit once or twice a day as a dessert after a meal","Fruit puree mixed into the dal-rice","Fresh homemade fruit juice","Packaged fruit juice twice a day"],a:0,r:"Fresh, seasonal, local fruit is given once or twice a day as a dessert after a meal, not mixed into meals. Fruit juice is not recommended."},
+{q:"How much animal milk a day do the videos recommend for a baby with no access to breast milk?",o:["150 ml","250 ml","500 ml","1 litre"],a:2,r:"500 ml of (always boiled) animal milk a day, plus 2 extra meals and foods from the other 7 groups every day."},
+{q:"What is right for an 8-month-old?",o:["3 meals of ½ cup, mashed","4 meals of ½ cup, soft chunky food","5 meals of ½ cup, finger foods","2 meals of 4 tablespoons of paste"],a:1,r:"At 8 months: 4 meals a day, ½ cup each; stop purees and pastes and give soft, chunky food."},
+{q:"What does combining cereals with pulses in a baby’s meal provide?",o:["Complete protein","More vitamin C","Less fibre","Protection from allergy"],a:0,r:"Cereal + pulse combinations, started as soon as possible after 6 months, give the baby complete protein."},
+{q:"Which snack is a choking risk for a 10-month-old, according to the videos?",o:["Whole grapes","Boiled egg pieces","Cooked vegetable pieces","Curd"],a:0,r:"Hard foods such as whole nuts, grapes, chickpeas and raw carrot pieces can cause choking."},
+{q:"Which can be added to a 10-month-old’s food?",o:["Salt","Jaggery","Honey","Nut and seed powder"],a:3,r:"No salt and no sugar of any kind (jaggery, honey, fruit juice) before 2 years. Nut, seed and leaf powders can be added while cooking."}];
+const POST=[
+{q:"In the videos, “6 months of age” means:",o:["The start of the 6th month","Completed 6 months, i.e. the start of the 7th month","Completed 5 months","Any time after 4 months"],a:1,r:"The baby has completed 6 months and started the 7th month of life."},
+{q:"An 8-month-old is still only breastfed because the grandmother says milk is enough. Which risk do the videos highlight?",o:["The baby will become allergic to milk","Growth and development are hindered, and the baby may refuse solids later","The baby will stop breastfeeding","There is no risk while the baby is gaining weight"],a:1,r:"After 6 months, breast milk alone is not enough; a late start hinders growth and development and may lead to later rejection of solid food."},
+{q:"The mother of a 13-month-old who now eats family food asks if she should stop breastfeeding. What do the videos advise?",o:["Stop at 1 year, since family food is enough","Continue till at least 2 years; complementary food supports breastfeeding","Stop once the child takes 5 meals a day","Give only night feeds from now"],a:1,r:"Complementary food supports breastfeeding, which continues till at least 2 years."},
+{q:"On day 10, a mother plans to introduce fish mixed into khichdi along with a new vegetable. What do the videos advise?",o:["Mixing is fine if the food is well cooked","Give the fish on its own first and combine it later, so an allergy can be identified","Introduce both new foods together to save time","Avoid fish until 1 year"],a:1,r:"Any new food is first given separately and combined later, to check for allergy. Only one new food every 4th day."},
+{q:"How much of a new food is given on the first day it is introduced?",o:["1 tablespoon, with the foods already given, increased gradually","½ cup","3 tablespoons","As much as the baby will take"],a:0,r:"Start with 1 tablespoon of the new food along with the earlier foods and increase it gradually every day."},
+{q:"The first paste is too thick and needs thinning. What should be added first?",o:["A little breast milk","Cow’s milk","Fruit juice","Unboiled tap water"],a:0,r:"Add a little breast milk; use boiled and cooled water only if breast milk is not available."},
+{q:"For a 6-month-old from day 4 onwards, how many meals a day and how much per meal?",o:["2 meals, 4 tablespoons each","3 meals, ½ cup each","2 meals, 2 tablespoons each","5 meals, 1 tablespoon each"],a:0,r:"From day 4 the total is 4 tablespoons of paste a meal, 2 meals a day, plus breastfeeding."},
+{q:"Ideally a baby’s diet includes all 8 food groups. Below how many groups do the videos call it a severe problem?",o:["3","5","7","8"],a:1,r:"Fewer than 5 food groups is a severe problem that must be corrected immediately."},
+{q:"Why are fruits added after all other foods?",o:["They cause allergy before 1 year","They are less dense in protein and fat, and their sweetness can make babies reluctant to accept other tastes","They are hard to digest before 1 year","They are too costly for daily use"],a:1,r:"Fruits are less dense in protein and fat (risk of weight stagnation), and babies should try many tastes before sweet ones to avoid picky eating."},
+{q:"A mother gives fresh homemade orange juice daily, because it is not packaged. What do the videos say?",o:["Homemade juice is fine","Fruit juice, homemade or readymade, is not recommended for this age group","Dilute it with water","Give it only in summer"],a:1,r:"Fruit juice is not recommended between 6 and 24 months, whether homemade or readymade. It also counts as a sugar to avoid before 2 years."},
+{q:"A 9-month-old has no access to breast milk. The caregiver gives 300 ml of unboiled cow’s milk and the usual meals. What do the videos advise?",o:["Raw milk is fine if fresh; 300 ml is enough","Boil the milk, give 500 ml a day, add 2 extra meals, and include foods from the other 7 groups daily","Boil the milk and keep it at 300 ml; no change to meals","Stop the milk and give only family food"],a:1,r:"Babies without breast milk need foods from the other 7 groups every day, 500 ml of boiled animal milk and 2 extra meals a day."},
+{q:"What is right for a 15-month-old?",o:["½ cup, 5 times a day","1 cup, 5 times a day (3 meals + 2 snacks)","1 cup, 3 times a day","½ cup, 4 times a day"],a:1,r:"After 12 months: part of family meals, 1 cup per meal, 5 times a day (3 main meals and 2 snacks), with breastfeeding."},
+{q:"Which methods do the videos name to increase the absorption of nutrients from food?",o:["Roasting, soaking, germinating, fermenting and cooking","Deep frying and adding sugar","Microwaving and reheating","Freezing and thawing"],a:0,r:"Roasting, soaking, germinating, fermenting and cooking increase nutrient absorption."},
+{q:"When should a 7-month-old be breastfed or given water, relative to a meal?",o:["Just before the meal, so the baby is calm","20–30 minutes before or after the meal","Only during the meal","At least 2 hours after the meal"],a:1,r:"Not just before a meal (a hungry baby tries new foods more readily); give them 20–30 minutes before or after."},
+{q:"Which of these may be given to a child under 2 years?",o:["Tea with milk","Packaged biscuits","Home-cooked curd","Honey"],a:2,r:"Before 2 years: no tea, coffee, packaged food or drinks, and no sugar of any kind, including honey. Curd is listed as a snack."}];
+
+/* ---------- State ---------- */
+const KEY="vkp.cfeed.v1";
+let S;try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){S={}}
+S.pre=S.pre||null;S.post=S.post||null;S.ch=S.ch||{};S.started=!!S.started;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const L="ABCD";
+const chDone=i=>{const c=S.ch[i]||{};return c[0]===true&&c[1]===true};
+const allDone=()=>CH.every((_,i)=>chDone(i));
+
+/* ---------- Test renderer ---------- */
+function renderTest(el,items,answers,reveal,onPick){
+  el.innerHTML=items.map((it,i)=>`<div class="q"><div class="qn">Question ${i+1} of ${items.length}</div><div class="qs">${it.q}</div>`+
+   it.o.map((o,j)=>{let cls="";if(reveal){if(j===it.a)cls="right";else if(answers[i]===j)cls="wrong";}
+    return `<button class="opt ${cls}" data-i="${i}" data-j="${j}" aria-pressed="${answers[i]===j}" ${reveal?"disabled":""}><span class="k">${L[j]}</span><span>${o}</span></button>`}).join("")+
+   (reveal?`<div class="fb ${answers[i]===it.a?"ok":"no"}"><b>${answers[i]===it.a?"Correct.":"Not quite. The answer is "+L[it.a]+"."}</b>${it.r}</div>`:"")+`</div>`).join("");
+  if(!reveal)el.querySelectorAll(".opt").forEach(b=>b.addEventListener("click",()=>{const i=+b.dataset.i,j=+b.dataset.j;answers[i]=j;
+    el.querySelectorAll(`.opt[data-i="${i}"]`).forEach(x=>x.setAttribute("aria-pressed",x===b));onPick()}));
+}
+const score=(items,ans)=>items.reduce((n,it,i)=>n+(ans[i]===it.a?1:0),0);
+
+/* ---------- Pretest ---------- */
+let preAns=[];
+function drawPre(){
+  $("#welcome").hidden=S.started;$("#pre").hidden=!S.started;
+  if(!S.started)return;
+  if(S.pre){$("#preQs").innerHTML="";$("#preSubmit").parentElement.hidden=true;
+    $("#preResult").innerHTML=`<div class="res"><div class="tile"><div class="v">${S.pre.score}/15</div><div class="l">Your pretest score</div></div></div><p class="note">Saved. The answers will be shown after your post-test. Now work through the five chapters below.</p>`;return;}
+  renderTest($("#preQs"),PRE,preAns,false,()=>{$("#preSubmit").disabled=preAns.filter(x=>x!=null).length<PRE.length});
+}
+$("#startBtn").addEventListener("click",()=>{S.name=$("#nm").value.trim();S.role=$("#role").value;S.started=true;save();drawPre();drawAll();$("#pre").scrollIntoView()});
+$("#preSubmit").addEventListener("click",()=>{S.pre={ans:preAns.slice(),score:score(PRE,preAns),at:Date.now()};save();drawAll();$("#chapters").scrollIntoView()});
+
+/* ---------- Chapters ---------- */
+function clipHTML(c){const[v,s,e,w]=c;return `<div class="clip"><div class="meta"><div><span class="tag">Video ${v}</span>${esc(VID[v].name)} · <b>${mmss(s)}–${mmss(e)}</b><small>Watch for: ${w}</small></div><button class="btn ghost" data-play="${v},${s},${e}">▶ Play clip</button></div><div class="frame" hidden></div></div>`}
+function figHTML(f){const[id,v,s,cap]=f;return `<figure><img data-src="img/${id}" alt="Screenshot: ${esc(cap)}" loading="lazy" width="640" height="360"><figcaption>${cap} · <a href="${ytLink(v,s)}" target="_blank" rel="noopener">Video ${v} ${mmss(s)}</a></figcaption></figure>`}
+function trHTML(clips){const parts=clips.map(([v,s,e])=>`<div style="margin-top:10px"><span class="tag">Video ${v} · ${mmss(s)}–${mmss(e)}</span></div>`+LINES[v].filter(l=>l.s>=s&&l.s<e).map(l=>`<div class="ln"><a href="${ytLink(v,l.s)}" target="_blank" rel="noopener">${l.t}</a><span>${esc(l.x)}</span></div>`).join(""));
+  return `<details class="tr"><summary>Read the transcript for this chapter</summary><div class="lines" tabindex="0" role="region" aria-label="Transcript">${parts.join("")}</div></details>`}
+function chapterHTML(c,i){
+  let extra="";
+  if(c.table)extra+=`<h3>Day-by-day at 6 months (2 meals a day + breastfeeding)</h3><div style="overflow:auto"><table><thead><tr><th>Day</th><th>Each meal</th><th>Total</th></tr></thead><tbody>${DAYS.map(d=>`<tr><td>${d[0]}</td><td>${d[1]}</td><td>${d[2]}</td></tr>`).join("")}</tbody></table></div>`;
+  if(c.ages)extra+=`<h3>The progression at a glance (with breastfeeding throughout)</h3><div style="overflow:auto"><table><thead><tr><th>Age</th><th>Per meal</th><th>Meals</th><th>Texture and examples</th></tr></thead><tbody><tr><td>6 months</td><td>1→4 tbsp</td><td>2 / day</td><td>Thick puree or paste, one new food every 4th day</td></tr>${AGES.map(a=>`<tr><td>${a[0]}</td><td>${a[1]}</td><td>${a[2]}</td><td>${a[3]}</td></tr>`).join("")}</tbody></table></div>`;
+  return `<details class="card chapter" id="ch${i+1}" style="--cc:var(${c.c})"><summary><span class="num">${i+1}</span><span class="ttl"><b>${c.t}</b><small>${c.s}</small></span><span class="st" id="st${i}"></span></summary><div class="body">
+  <h3>By the end of this chapter you can</h3><ul class="obj">${c.obj.map(o=>`<li>${OBJ[o]}</li>`).join("")}</ul>
+  <h3>1 · Watch</h3>${c.clips.map(clipHTML).join("")}
+  <h3>2 · Key points</h3><ul class="kp">${c.kp.map(k=>`<li>${k}</li>`).join("")}</ul>${extra}
+  <h3>3 · Look</h3><div class="figs">${c.figs.map(figHTML).join("")}</div>
+  <h3>4 · Read</h3>${trHTML(c.clips)}
+  <h3>5 · Check yourself</h3><div class="checks" data-ch="${i}"></div></div></details>`}
+function drawChecks(i){
+  const box=document.querySelector(`.checks[data-ch="${i}"]`);const st=S.ch[i]||{};const pick=S["pk"+i]||{};
+  box.innerHTML=CH[i].checks.map((k,qi)=>{const p=pick[qi];const done=p!=null;
+    return `<div class="q"><div class="qs">${k.q}</div>`+k.o.map((o,j)=>{let cls="";if(done&&j===p)cls=p===k.a?"right":"wrong";return `<button class="opt ${cls}" data-q="${qi}" data-j="${j}" aria-pressed="${p===j}"><span class="k">${L[j]}</span><span>${o}</span></button>`}).join("")+
+    (done?`<div class="fb ${p===k.a?"ok":"no"}" role="status"><b>${p===k.a?"Correct.":"Not yet. Look again at the key points and try another option."}</b>${p===k.a?k.r:""}</div>`:"")+`</div>`}).join("")+
+    (chDone(i)?`<p class="fb ok"><b>Chapter ${i+1} complete.</b>${i<4?" Open the next chapter.":" All chapters done: the post-test is open below."}</p>`:"");
+  box.querySelectorAll(".opt").forEach(b=>b.addEventListener("click",()=>{const qi=+b.dataset.q,j=+b.dataset.j;S["pk"+i]=Object.assign({},S["pk"+i],{[qi]:j});
+    S.ch[i]=Object.assign({},S.ch[i],{[qi]:j===CH[i].checks[qi].a});save();drawChecks(i);drawAll(false)}));
+}
+function buildChapters(){
+  $("#chapters").innerHTML=`<div class="card" style="margin-bottom:0"><h2>Self-directed learning</h2><p>Work through the chapters in order. Each one has five steps: <b>watch</b> the clip, read the <b>key points</b>, <b>look</b> at the screenshots, <b>read</b> the transcript if you want more, then <b>check</b> yourself.</p></div>`+CH.map(chapterHTML).join("");
+  CH.forEach((_,i)=>drawChecks(i));
+  document.querySelectorAll("[data-play]").forEach(b=>b.addEventListener("click",()=>{const[v,s,e]=b.dataset.play.split(",");const f=b.closest(".clip").querySelector(".frame");
+    f.hidden=false;f.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${VID[v].id}?start=${s}&end=${e}&autoplay=1&rel=0" title="${esc(VID[v].name)} clip" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;b.hidden=true}));
+  document.querySelectorAll("img[data-src]").forEach(img=>{const base=img.dataset.src;const exts=["webp","png","jpg","jpeg"];let k=0;
+    img.onerror=()=>{k++;if(k<exts.length)img.src=base+"."+exts[k];else{const d=document.createElement("div");d.className="ph";d.textContent="Screenshot "+base.split("/")[1]+" (add "+base+".webp)";img.replaceWith(d)}};
+    img.src=base+"."+exts[0];img.addEventListener("click",()=>{$("#lbImg").src=img.src;$("#lbImg").alt=img.alt;$("#lb").classList.add("on");$("#lbClose").focus()})});
+  document.querySelectorAll(".chapter").forEach(d=>d.querySelector("summary").addEventListener("click",ev=>{if(d.hasAttribute("data-locked")){ev.preventDefault()}}));
+}
+$("#lbClose").addEventListener("click",()=>$("#lb").classList.remove("on"));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")$("#lb").classList.remove("on")});
+
+/* ---------- Post-test and results ---------- */
+let postAns=[];
+function drawPost(){
+  const open=!!S.pre&&allDone();
+  $("#postLock").hidden=open;$("#postBody").hidden=!open||!!S.post;
+  if(open&&!S.post)renderTest($("#postQs"),POST,postAns,false,()=>{$("#postSubmit").disabled=postAns.filter(x=>x!=null).length<POST.length});
+  if(S.post)drawResults();else $("#results").innerHTML="";
+  $("#certCard").hidden=!(S.post&&S.post.score>=12);
+  if(!$("#certCard").hidden)drawCert();
+}
+$("#postSubmit").addEventListener("click",()=>{S.post={ans:postAns.slice(),score:score(POST,postAns),at:Date.now(),tries:((S.post&&S.post.tries)||S.postTries||0)+1};S.postTries=S.post.tries;save();drawAll();$("#results").scrollIntoView()});
+function drawResults(){
+  const pre=S.pre.score,post=S.post.score,gain=pre<15?Math.round(100*(post-pre)/(15-pre)):0,pass=post>=12;
+  const rows=OBJ.map((o,i)=>`<tr><td>${i+1}. ${o}</td><td class="${S.pre.ans[i]===PRE[i].a?"y":"n"}">${S.pre.ans[i]===PRE[i].a?"✓":"✗"}</td><td class="${S.post.ans[i]===POST[i].a?"y":"n"}">${S.post.ans[i]===POST[i].a?"✓":"✗"}</td></tr>`).join("");
+  $("#results").innerHTML=`<h3>Your results</h3><div class="res"><div class="tile"><div class="v">${pre}/15</div><div class="l">Pretest</div></div><div class="tile"><div class="v">${post}/15</div><div class="l">Post-test</div></div><div class="tile"><div class="v">${gain}%</div><div class="l">Learning gain (share of the possible improvement achieved)</div></div></div>
+  <div class="cmp" aria-hidden="true"><div><span>Pretest</span><i style="width:${pre/15*100}%"></i></div><div class="post"><span>Post-test</span><i style="width:${post/15*100}%"></i></div></div>
+  <p class="fb ${pass?"ok":"no"}"><b>${pass?"Passed. Your certificate is below.":"Not yet at 12/15."}</b>${pass?"":"Review the chapters marked ✗ in the table, then retake the post-test."}</p>
+  <div style="overflow:auto"><table><thead><tr><th>Learning point</th><th>Pre</th><th>Post</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <details class="tr"><summary>Review post-test answers with explanations</summary><div style="padding:0 14px" id="postReview"></div></details>
+  <details class="tr"><summary>Review pretest answers with explanations</summary><div style="padding:0 14px" id="preReview"></div></details>
+  <div class="row"><button class="btn ghost" id="retake">Retake the post-test</button></div>`;
+  renderTest($("#postReview"),POST,S.post.ans,true);renderTest($("#preReview"),PRE,S.pre.ans,true);
+  $("#retake").addEventListener("click",()=>{S.post=null;postAns=[];save();drawAll();$("#post").scrollIntoView()});
+}
+
+/* ---------- Certificate ---------- */
+function code(){const s=[S.name,S.role,S.pre&&S.pre.score,S.post&&S.post.score,S.post&&S.post.at].join("|");let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return "CF26-"+(h>>>0).toString(36).toUpperCase()}
+function drawCert(){
+  const c=$("#cert"),x=c.getContext("2d"),W=c.width,H=c.height;
+  x.fillStyle="#fffdf8";x.fillRect(0,0,W,H);x.strokeStyle="#0b6e69";x.lineWidth=14;x.strokeRect(40,40,W-80,H-80);x.lineWidth=2;x.strokeRect(66,66,W-132,H-132);
+  x.textAlign="center";x.fillStyle="#0b6e69";x.font="700 30px system-ui,sans-serif";x.fillText("VIKKYPAEDIA · PAEDIATRIC MEDICAL EDUCATION",W/2,170);
+  x.fillStyle="#13232b";x.font="700 64px Georgia,serif";x.fillText("Certificate of Completion",W/2,270);
+  x.font="28px system-ui,sans-serif";x.fillStyle="#3d5059";x.fillText("This is to certify that",W/2,350);
+  x.fillStyle="#13232b";x.font="italic 700 66px Georgia,serif";x.fillText(S.name||"Learner",W/2,450);
+  x.font="28px system-ui,sans-serif";x.fillStyle="#3d5059";if(S.role)x.fillText(S.role,W/2,500);
+  x.fillText("has completed the self-directed learning module",W/2,570);
+  x.fillStyle="#0b6e69";x.font="700 44px Georgia,serif";x.fillText("Complementary Feeding for Babies 6–24 Months",W/2,640);
+  x.fillStyle="#3d5059";x.font="28px system-ui,sans-serif";
+  x.fillText(`Pretest ${S.pre.score}/15  ·  Post-test ${S.post.score}/15  ·  Completed ${new Date(S.post.at).toLocaleDateString("en-IN",{day:"numeric",month:"long",year:"numeric"})}`,W/2,710);
+  x.font="22px system-ui,sans-serif";x.fillText("Content based on Spoken Tutorial, IIT Bombay (CC BY-SA 4.0).",W/2,770);x.fillText("Attests completion of an online self-assessment; it is not a clinical credential.",W/2,802);
+  x.strokeStyle="#13232b";x.lineWidth=1.5;x.beginPath();x.moveTo(W-620,920);x.lineTo(W-200,920);x.stroke();
+  x.fillStyle="#13232b";x.font="italic 44px 'Great Vibes','Brush Script MT',cursive";x.fillText("Vikram Sakaleshpur Kumar",W-410,905);
+  x.font="700 24px system-ui,sans-serif";x.fillText("Dr Vikram Sakaleshpur Kumar",W-410,960);x.font="22px system-ui,sans-serif";x.fillStyle="#3d5059";x.fillText("Medical Educator",W-410,992);
+  x.textAlign="left";x.font="20px ui-monospace,monospace";x.fillText("Code: "+code(),200,960);
+}
+$("#dlCert").addEventListener("click",()=>{const a=document.createElement("a");a.download="Complementary-Feeding-Certificate.png";a.href=$("#cert").toDataURL("image/png");a.click()});
+
+/* ---------- Path, progress, locks ---------- */
+function drawAll(rebuild){
+  const steps=["Pretest","Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Post-test"];
+  const done=[!!S.pre,...CH.map((_,i)=>chDone(i)),!!(S.post&&S.post.score>=12)];
+  const now=done.indexOf(false);
+  $("#path").innerHTML=steps.map((s,i)=>`<div class="step ${done[i]?"done":""} ${i===now?"now":""}"><b></b>${s}</div>`).join("");
+  const p=Math.round(done.filter(Boolean).length/7*100);$("#pct").textContent=p+"%";$("#barFill").style.width=p+"%";
+  CH.forEach((_,i)=>{const d=$("#ch"+(i+1)),st=$("#st"+i);const locked=!S.pre||(i>0&&!chDone(i-1));
+    if(locked){d.setAttribute("data-locked","");d.open=false;st.textContent="Locked";st.className="st"}else{d.removeAttribute("data-locked");st.textContent=chDone(i)?"Complete":"Open";st.className="st"+(chDone(i)?" done":"")}});
+  drawPost();
+}
+function fullTr(){$("#fullTr").innerHTML=["A","B"].map(v=>`<details class="tr"><summary>Video ${v}: ${esc(VID[v].name)}</summary><div class="lines" tabindex="0" role="region" aria-label="Transcript ${v}">${LINES[v].map(l=>`<div class="ln"><a href="${ytLink(v,l.s)}" target="_blank" rel="noopener">${l.t}</a><span>${esc(l.x)}</span></div>`).join("")}</div></details>`).join("")}
+$("#resetBtn").addEventListener("click",()=>{if(confirm("Erase all your answers and progress on this device? This cannot be undone.")){try{localStorage.removeItem(KEY)}catch(e){}location.reload()}});
+
+if(S.name)$("#nm").value=S.name;if(S.role)$("#role").value=S.role;
+buildChapters();fullTr();drawPre();drawAll();
+</script>
+</body>
+</html>
